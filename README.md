@@ -5,6 +5,7 @@ extension records time spent on pages, while this Next.js platform stores the
 data, groups it into projects, and turns it into dashboards and AI-powered
 insights.
 
+<img width="1919" height="982" alt="echo" src="https://github.com/user-attachments/assets/483c965e-083a-493b-99c7-76f8b3306c07" />
 ## Features
 
 - **Activity tracking** – receives page URL, title, duration, and timestamp from
